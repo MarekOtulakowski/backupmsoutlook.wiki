@@ -7,3 +7,6 @@ setup-backupmsoutlook-v1.3-alpha.zip
 
 source-backupmsoutlook-v1.3-alpha.zip
 * source for release v.1.3 alpha
+
+setup-backupmsoutlook-v1.3.1.0.exe
+* Since v.1.3.1.0 signing OpenSource Developer certificate, upgrade dll Microsoft.w32.TaskScheduler.dll, upgrade to .NET 4.0 Client Profile
