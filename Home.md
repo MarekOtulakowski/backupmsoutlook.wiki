@@ -28,3 +28,5 @@ System Requirements
 Windows 7 32 and 64 bit (other Windows not tested yet)
 Net Framework 3.5
 Microsoft Outlook 2007 and 2010 32 and 64 bit (other Office version not tested yet)
+
+Since v.1.3.1.0 signing OpenSource Developer certificate, upgrade dll Microsoft.w32.TaskScheduler.dll, upgrade to .NET 4.0 Client Profile
